@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">AV.</a>
+  <div class="nav-links">
+    <a href="#about">Sobre mí</a>
+    <a href="#projects">Proyectos</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contacto</a>
+    <button class="theme-toggle" id="themeBtn">☀ light</button>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg-text">Dev.</div>
+  <div class="hero-inner">
+    <div class="hero-label">disponible para proyectos</div>
+    <div class="hero-name-wrap">
+      <h1>Jorge Edgardo<br><em>Silva Castellanos.</em></h1>
+    </div>
+    <p class="hero-sub">Desarrollador frontend con pasión por el diseño. Creo interfaces que combinan funcionalidad con estética cuidada.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">Ver proyectos →</a>
+      <a href="#contact" class="btn-ghost">Contactar</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    scroll
+  </div>
+</section>
+
+<section id="about">
+  <div>
+    <div class="section-label reveal">Sobre mí</div>
+    <h2 class="reveal reveal-delay-1">Construyo con <em>código</em> y criterio.</h2>
+    <div class="about-text reveal reveal-delay-2">
+      <p>Soy desarrollador con 2 años de experiencia creando productos web. Me interesa la intersección entre el código limpio y el diseño visual con propósito.</p>
+      <p>Cuando no estoy en la terminal, estoy aprendiendo diseño tipográfico o explorando nuevas herramientas de desarrollo.</p>
+    </div>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card reveal reveal-delay-1">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">proyectos completados</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-2">
+      <div class="stat-num">2</div>
+      <div class="stat-label">años de experiencia</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-3">
+      <div class="stat-num">5</div>
+      <div class="stat-label">clientes satisfechos</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-4">
+      <div class="stat-num">∞</div>
+      <div class="stat-label">tazas de café</div>
+    </div>
+  </div>
+</section>
+
+<div class="line-accent" style="margin: 0 3rem;"></div>
+
+<section id="projects">
+  <div class="projects-header">
+    <div>
+      <div class="section-label reveal">Proyectos</div>
+      <h2 class="reveal reveal-delay-1">Trabajo <em>reciente.</em></h2>
+    </div>
+    <a href="https://github.com" class="btn-ghost reveal" style="white-space:nowrap">Ver GitHub →</a>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-num">01 / 2024</div>
+      <div class="project-title">Gestor de Tareas</div>
+      <p class="project-desc">App Kanban con drag & drop, filtros por prioridad y persistencia en localStorage. Sin dependencias externas.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">localStorage</span>
+      </div>
+      <a href="#" class="project-link">Ver proyecto →</a>
+    </div>
+    <div class="project-card reveal reveal-delay-1">
+      <div class="project-num">02 / 2024</div>
+      <div class="project-title">App del Clima</div>
+      <p class="project-desc">Consulta el clima en tiempo real con geolocalización usando OpenWeatherMap API. Diseño responsive.</p>
+      <div class="project-tags">
+        <span class="tag">Fetch API</span><span class="tag">Async/Await</span><span class="tag">Geolocation</span>
+      </div>
+      <a href="#" class="project-link">Ver proyecto →</a>
+    </div>
+    <div class="project-card reveal reveal-delay-2">
+      <div class="project-num">03 / 2024</div>
+      <div class="project-title">API REST con Flask</div>
+      <p class="project-desc">Backend para gestión de notas con endpoints CRUD, autenticación JWT y base de datos SQLite.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">JWT</span>
+      </div>
+      <a href="#" class="project-link">Ver proyecto →</a>
+    </div>
+    <div class="project-card reveal reveal-delay-3">
+      <div class="project-num">04 / 2024</div>
+      <div class="project-title">Dashboard de Analytics</div>
+      <p class="project-desc">Panel de análisis de datos con gráficas interactivas construido con Streamlit y Pandas.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Streamlit</span>
+      </div>
+      <a href="#" class="project-link">Ver proyecto →</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-label reveal">Habilidades</div>
+  <h2 class="reveal reveal-delay-1">Lo que <em>domino.</em></h2>
+  <div class="skills-grid">
+    <div class="skill-group reveal reveal-delay-1">
+      <h3>Frontend</h3>
+      <div class="skill-item">HTML / CSS <div class="skill-dot"></div></div>
+      <div class="skill-item">JavaScript <div class="skill-dot"></div></div>
+      <div class="skill-item">React <div class="skill-dot"></div></div>
+      <div class="skill-item">Responsive Design <div class="skill-dot"></div></div>
+    </div>
+    <div class="skill-group reveal reveal-delay-2">
+      <h3>Backend</h3>
+      <div class="skill-item">Python <div class="skill-dot"></div></div>
+      <div class="skill-item">Flask / FastAPI <div class="skill-dot"></div></div>
+      <div class="skill-item">Node.js <div class="skill-dot"></div></div>
+      <div class="skill-item">REST APIs <div class="skill-dot"></div></div>
+    </div>
+    <div class="skill-group reveal reveal-delay-3">
+      <h3>Herramientas</h3>
+      <div class="skill-item">Git / GitHub <div class="skill-dot"></div></div>
+      <div class="skill-item">VS Code <div class="skill-dot"></div></div>
+      <div class="skill-item">Figma <div class="skill-dot"></div></div>
+      <div class="skill-item">Linux / CLI <div class="skill-dot"></div></div>
+    </div>
+    <div class="skill-group reveal reveal-delay-4">
+      <h3>Datos</h3>
+      <div class="skill-item">Pandas <div class="skill-dot"></div></div>
+      <div class="skill-item">SQL / SQLite <div class="skill-dot"></div></div>
+      <div class="skill-item">Matplotlib <div class="skill-dot"></div></div>
+      <div class="skill-item">Streamlit <div class="skill-dot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label reveal" style="justify-content: center;">Contacto</div>
+    <h2 class="reveal reveal-delay-1">¿Tienes un <em>proyecto</em> en mente?</h2>
+    <p class="reveal reveal-delay-2" style="color: var(--text2); margin-top: 1rem;">Estoy disponible para proyectos freelance y oportunidades de trabajo. Escríbeme.</p>
+    <a href="mailto:hola@alejandro.dev" class="contact-email reveal reveal-delay-3">hola@alejandro.dev</a>
+    <div class="social-links reveal reveal-delay-4">
+      <a href="https://github.com">GitHub</a>
+      <a href="https://linkedin.com">LinkedIn</a>
+      <a href="https://twitter.com">Twitter</a>
+      <a href="/cv.pdf">CV ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <span>© 2024 Alejandro Vega</span>
+  <span>Diseñado y desarrollado con cariño ✦</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
